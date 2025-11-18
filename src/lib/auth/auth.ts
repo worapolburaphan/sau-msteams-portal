@@ -1,36 +1,29 @@
-import { supabase } from '$lib/supabase-client';
+import type { SupabaseClient } from '@supabase/supabase-js';
 
-export const isAuthenticated = async () => {
-	try {
-		const { data, error } = await supabase.auth.getUser();
-		if (error) {
-			return false;
-		}
-		return data.user !== null;
-	} catch (err: unknown) {
-		console.error(err);
+export const isAuthenticated = async (supabase: SupabaseClient) => {
+	const { data, error } = await supabase.auth.getSession();
+	if (error) {
 		return false;
 	}
-};
+	return data.session !== null;
+}
 
-export const signInWithAzure = async (redirectTo: string) => {
+export const signInWithAzure = async (supabase: SupabaseClient, redirectTo: string) => {
 	const { data, error } = await supabase.auth.signInWithOAuth({
 		provider: 'azure',
 		options: {
 			scopes: 'email offline_access',
-			redirectTo,
-			skipBrowserRedirect: true
+			redirectTo
 		}
 	});
 
 	if (error) {
 		throw error;
 	}
-
 	return data
 };
 
-export const signOut = async () => {
+export const signOut = async (supabase: SupabaseClient) => {
 	const { error } = await supabase.auth.signOut();
 	if (error) {
 		throw error;

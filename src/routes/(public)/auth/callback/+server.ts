@@ -3,15 +3,18 @@ import { redirect } from '@sveltejs/kit';
 export const GET = async (event) => {
 	const {
 		url,
+		locals: { supabase }
 	} = event;
-	const accessToken = url.searchParams.get('accessToken') as string;
-	const refreshToken = url.searchParams.get('refresh_token') ?? '/';
-	if (accessToken) {
-		console.log('accessToken', accessToken);
-		console.log('refreshToken', refreshToken);
 
-		redirect(303, '/classrooms');
+	const code = url.searchParams.get('code') as string;
+	const next = url.searchParams.get('next') ?? '/';
+	if (code) {
+		const { error } = await supabase.auth.exchangeCodeForSession(code);
+		if (!error) {
+			redirect(303, `/${next.slice(1)}`);
+		}
 	}
+
 	// return the user to an error page with instructions
 	redirect(303, '/auth/auth-code-error');
 };

@@ -21,7 +21,8 @@
 		"@eslint/compat": "^1.4.0",
 		"@eslint/js": "^9.38.0",
 		"@inlang/paraglide-js": "^2.4.0",
-		"@lucide/svelte": "^0.554.0",
+		"@internationalized/date": "^3.8.1",
+		"@lucide/svelte": "^0.544.0",
 		"@playwright/test": "^1.56.1",
 		"@sveltejs/adapter-auto": "^7.0.0",
 		"@sveltejs/kit": "^2.47.1",
@@ -29,6 +30,7 @@
 		"@tailwindcss/vite": "^4.1.14",
 		"@types/node": "^22",
 		"@vitest/browser-playwright": "^4.0.5",
+		"bits-ui": "^2.11.0",
 		"clsx": "^2.1.1",
 		"eslint": "^9.38.0",
 		"eslint-config-prettier": "^10.1.8",
@@ -53,6 +55,7 @@
 	"dependencies": {
 		"@supabase/ssr": "^0.7.0",
 		"@supabase/supabase-js": "^2.81.1",
-		"@tanstack/svelte-query": "^6.0.8"
+		"@tanstack/svelte-query": "^6.0.8",
+		"gsap": "^3.13.0"
 	}
 }
