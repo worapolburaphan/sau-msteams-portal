@@ -1,0 +1,11 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hello, {name} from th!",
+	"auth_error_title": "เกิดข้อผิดพลาดในการยืนยันตัวตน",
+	"auth_error_description": "เราไม่สามารถลงชื่อเข้าใช้ให้คุณได้เนื่องจากเกิดปัญหาการยืนยันตัวตน",
+	"auth_error_description_hint": "อาจเกิดจากโค้ดการเข้าสู่ระบบหมดอายุหรือไม่ถูกต้อง",
+	"auth_error_try_again": "ลองใหม่อีกครั้ง",
+	"auth_error_footer": "หากปัญหายังคงอยู่ โปรดติดต่อผู้ดูแลระบบหรือลองอีกครั้งภายหลัง",
+	"login_button": "ลงชื่อเข้าใช้ด้วย Microsoft Account",
+	"logout_button": "ออกจากระบบ"
+}

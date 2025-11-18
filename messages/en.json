@@ -1,0 +1,9 @@
+{
+	"$schema": "https://inlang.com/schema/inlang-message-format",
+	"hello_world": "Hello, {name} from en!",
+	"auth_error_title": "Authentication Error",
+	"auth_error_description": "We couldn't sign you in due to an authentication error.",
+	"auth_error_description_hint": "This may have been caused by an expired or invalid login code.",
+	"auth_error_try_again": "Try Again",
+	"auth_error_footer": "If the problem persists, please contact the developer or try again later."
+}
