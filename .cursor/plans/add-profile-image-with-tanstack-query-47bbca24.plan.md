@@ -7,9 +7,9 @@ Add a profile image component that displays the user's Microsoft profile photo a
 
 ## Implementation Steps
 
-### 1. Install Avatar Component
+### 1. Skip this Install Avatar Component
 
-- Install the shadcn Avatar component using: `bun x shadcn-svelte@latest add avatar`
+- Skip Install the shadcn Avatar component using: `bun x shadcn-svelte@latest add avatar` already installed
 - This will create the avatar component files in `src/lib/components/ui/avatar/`
 
 ### 2. Update Server Load Function
@@ -64,7 +64,7 @@ Add a profile image component that displays the user's Microsoft profile photo a
 
 ### To-dos
 
-- [ ] Verify that data.session.provider_token is available or update server load to include it
-- [ ] Create query function to fetch profile image from Microsoft Graph API using bearer token
+- [x] Verify that data.session.provider_token is available or update server load to include it
+- [x] Create query function to fetch profile image from Microsoft Graph API using bearer token
+- [x] Update protected layout to include ProfileImage component positioned at top right
 - [ ] Create ProfileImage component with loading, error, and success states
-- [ ] Update protected layout to include ProfileImage component positioned at top right

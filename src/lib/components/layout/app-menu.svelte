@@ -68,7 +68,7 @@
 	}
 </script>
 
-<div class="w-2/3 m-auto pt-8">
+<div class="w-2/3 m-auto">
 	<Menubar.Root>
 		{#each menuGroups as group}
 			{@const menuItems = menuManager.getMenuItemsForGroup(group, menuContext)}

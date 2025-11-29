@@ -6,13 +6,13 @@ export const isAuthenticated = async (supabase: SupabaseClient) => {
 		return false;
 	}
 	return data.session !== null;
-}
+};
 
 export const signInWithAzure = async (supabase: SupabaseClient, redirectTo: string) => {
 	const { data, error } = await supabase.auth.signInWithOAuth({
 		provider: 'azure',
 		options: {
-			scopes: 'email offline_access',
+			scopes: 'email offline_access User.Read User.ReadBasic.All',
 			redirectTo
 		}
 	});
@@ -20,7 +20,7 @@ export const signInWithAzure = async (supabase: SupabaseClient, redirectTo: stri
 	if (error) {
 		throw error;
 	}
-	return data
+	return data;
 };
 
 export const signOut = async (supabase: SupabaseClient) => {

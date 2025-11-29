@@ -7,9 +7,9 @@ export const load: LayoutServerLoad = async ({ locals: { safeGetSession } }) => 
 	if (!user?.id) {
 		return redirect(303, '/auth/login');
 	}
-	
+
 	return {
 		session,
-		user,
+		user
 	};
 };
